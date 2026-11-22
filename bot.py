@@ -45,7 +45,7 @@ logging.getLogger("httpx").setLevel(logging.WARNING)
 # Конфигурация
 # --------------------------------------------------------------------------- #
 
-GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.5-flash"
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-2.5-flash"
 GREEN_API_URL = (os.getenv("GREEN_API_URL") or "https://api.green-api.com").rstrip("/")
 SALON_NAME = os.getenv("SALON_NAME") or "наш салон"
 SALON_CONTACT = os.getenv("SALON_CONTACT") or ""
